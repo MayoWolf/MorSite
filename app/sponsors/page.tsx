@@ -17,10 +17,10 @@ export const metadata: Metadata = {
 
 const sponsors = [
   { name: "Beverly Hills Education Foundation", mark: "bhef", href: "https://www.bhef.org/", width: 1000, height: 190 },
+  { name: "Xsolla", mark: "xsolla", format: "svg", href: "https://xsolla.com/", width: 141, height: 38, dark: true },
   { name: "Gene Haas Foundation", mark: "gene-haas", href: "https://www.ghaasfoundation.org/", width: 496, height: 500, dark: true },
   { name: "Ohana & Co", mark: "ohana", href: "https://www.ohanaco.com/", width: 744, height: 248, dark: true },
   { name: "Optimus Properties, LLC", mark: "optimus", href: "https://optimuspropertiesllc.com/", width: 1000, height: 250 },
-  { name: "Xsolla", mark: "xsolla", format: "svg", href: "https://xsolla.com/", width: 141, height: 38, dark: true },
 ];
 
 const partners = [
